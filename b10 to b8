@@ -1,0 +1,14 @@
+b10_num=int(input("enter a base 10 number :"))
+org_num=b10_num
+octal_num=""
+
+if b10_num==0:
+    octal_num="0"
+    
+while b10_num>0:
+    rem=b10_num%8
+    octal_num= str(rem) +octal_num
+    b10_num=b10_num//8
+    
+print(f"decimal: {org_num}")
+print(f"octal: {octal_num}")
